@@ -1,0 +1,1 @@
+This doc outlines how to use the BoardingPass class
